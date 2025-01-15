@@ -7,7 +7,7 @@
 
   "env": {
     "BOT_NUMBER": {
-      "description": "Put the number here.",
+      "description": "+94766242158",
       "required": true
     },  
 
@@ -17,16 +17,16 @@
     },
 
     "SESSION_ID": {
-      "description": "Enter session-id here",
+      "description": "PRABATH-MD~6KxxSTST#hWhv7fhgo9gCeRmrT3_8BKy3Jx-v5PjDxwWaF9BiW_c",
       "required": false
     },
     
     "GITHUB_USERNAME": {
-      "description": "Put your github username here.",
+      "description": "manuu2006x5",
       "required": true
     },
     "GITHUB_AUTH_TOKEN": {
-      "description": "Put your github auth-token here.",
+      "description": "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",
       "required": true
     }   
 },
